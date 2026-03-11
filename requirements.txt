@@ -1,0 +1,9 @@
+streamlit
+pandas
+st-gsheets-connection
+lxml
+fpdf
+zeep
+streamlit-javascript
+openpyxl
+xlsxwriter
